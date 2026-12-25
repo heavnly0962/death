@@ -1,1 +1,11 @@
+{
+  "name": "death note",
+  "fonts": [
+    {
+      "name": "DEATHNOTE-Font",
+      "postscriptName": "DEATHNOTE-Font",
+      "url": "https://raw.githubusercontent.com/heavnly0962/dea-h-no-e/refs/heads/main/DEATHNOTE-Font.ttf"
+    }
+  ]
+}
 
