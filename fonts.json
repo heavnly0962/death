@@ -1,6 +1,7 @@
 {
   "spec": 1,
   "name": "death note",
+  "main": "DEATHNOTE-Font",
   "fonts": {
     "DEATHNOTE-Font": "https://raw.githubusercontent.com/heavnly0962/dea-h-no-e/main/DEATHNOTE-Font.ttf"
   }
